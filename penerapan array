@@ -1,0 +1,20 @@
+#Nama : Muh Alwi 
+#NIM : D0425007
+#Tugas penerapan array 
+
+# Contoh array (list) untuk menyimpan nilai mahasiswa
+nilai = [80, 85, 90, 75, 88]
+
+# Menampilkan semua nilai
+print("Data nilai:", nilai)
+
+# Mengakses elemen tertentu
+print("Nilai pertama:", nilai[0])
+
+# Menambahkan elemen baru
+nilai.append(95)
+print("Setelah ditambah:", nilai)
+
+# Menghitung rata-rata
+rata = sum(nilai) / len(nilai)
+print("Rata-rata:", rata)
